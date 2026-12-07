@@ -150,6 +150,12 @@
     "Permissions": "Everyone"
   },
   {
+    "Trigger": "!fishevent",
+    "Description": "Current fishing event and rules",
+    "Group": "Pixel Avatar Commands",
+    "Permissions": "Everyone"
+  },
+  {
     "Trigger": "!fishpb",
     "Description": "View your best catches and collection. Add @username to view theirs: !fishpb [@username].",
     "Group": "Pixel Avatar Commands",
@@ -158,6 +164,12 @@
   {
     "Trigger": "!fishrank, !fishranks, !fishlb",
     "Description": "View the fishing leaderboard or check a viewer rank. Usage: !fishrank [@username].",
+    "Group": "Pixel Avatar Commands",
+    "Permissions": "Everyone"
+  },
+  {
+    "Trigger": "!fishtrophies",
+    "Description": "Your permanent fishing tournament trophies",
     "Group": "Pixel Avatar Commands",
     "Permissions": "Everyone"
   },
