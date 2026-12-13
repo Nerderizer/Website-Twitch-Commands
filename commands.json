@@ -151,7 +151,7 @@
   },
   {
     "Trigger": "!fishevent",
-    "Description": "Current fishing event and rules",
+    "Description": "View fishing event and rules. Broadcaster: !fishevent <frenzy|rare|treasure|challenge|tournament>",
     "Group": "Pixel Avatar Commands",
     "Permissions": "Everyone"
   },
