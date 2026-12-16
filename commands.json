@@ -360,6 +360,12 @@
     "Permissions": "Everyone"
   },
   {
+    "Trigger": "!raid",
+    "Description": "Share two raid messages",
+    "Group": "Viewer Commands",
+    "Permissions": "Everyone"
+  },
+  {
     "Trigger": "!searchquote",
     "Description": "Search quotes by text and list matching quote numbers. Usage: !searchquote <word or @username>",
     "Group": "Viewer Commands",
