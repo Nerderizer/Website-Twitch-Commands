@@ -138,6 +138,12 @@
     "Permissions": "Everyone"
   },
   {
+    "Trigger": "!catches",
+    "Description": "View your own catch collection. Usage: !catches [page]",
+    "Group": "Pixel Avatar Commands",
+    "Permissions": "Everyone"
+  },
+  {
     "Trigger": "!color",
     "Description": "Change your avatar outfit color using the numbered on-screen legend. Usage: !color <number>.",
     "Group": "Pixel Avatar Commands",
